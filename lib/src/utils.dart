@@ -44,7 +44,7 @@ extension LineInfoExtension on LineInfo {
 
     // if the range starts and ends on the same line, only return
     // 3 elements, where the first is the line number, and the others
-    // are startCol and endCol. This is apart of the scip spec
+    // are startCol and endCol. This is a part of the scip spec
     if (res[0] == res[2]) {
       res.removeAt(2);
     }
